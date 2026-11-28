@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+outputs/
+*.log
+*.aux
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.tar*
+.env

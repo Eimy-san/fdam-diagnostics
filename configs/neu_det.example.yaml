@@ -1,0 +1,24 @@
+# NEU-DET layout template (NOT a split manifest)
+#
+# This file documents the dataset layout and class order used by the archived
+# runs. It does not recreate the original train/val/test split, which could
+# not be recovered from the recorded seed alone.
+#
+# Expected directory layout:
+#
+#   <root>/images/train   <root>/labels/train
+#   <root>/images/val     <root>/labels/val
+#   <root>/images/test    <root>/labels/test
+#
+path: /path/to/neu-det-yolo
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: crazing
+  1: inclusion
+  2: patches
+  3: pitted_surface
+  4: rolled-in_scale
+  5: scratches

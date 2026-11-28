@@ -1,0 +1,27 @@
+# GC10-DET layout template (NOT a split manifest)
+#
+# The archived conversion sorted image names before shuffling with seed 42,
+# but the exact split membership is not distributed here.
+#
+# Expected directory layout:
+#
+#   <root>/images/train   <root>/labels/train
+#   <root>/images/val     <root>/labels/val
+#   <root>/images/test    <root>/labels/test
+#
+path: /path/to/gc10-det-yolo
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: punching_hole
+  1: welding_line
+  2: crescent_gap
+  3: water_spot
+  4: oil_spot
+  5: silk_spot
+  6: inclusion
+  7: rolled_pit
+  8: crease
+  9: waist_folding
